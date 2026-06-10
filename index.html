@@ -227,7 +227,7 @@
         /* Фон блока 1 — загрузите `assets/images/overlay-bg.jpg` в проект */
         .block-1 {
             /* Используем загруженное изображение из папки assets/images */
-            background: linear-gradient(rgba(250,245,237,0.55), rgba(250,245,237,0.55)), url('assets/images/5283150975331932502.jpg') center/cover no-repeat;
+            background: linear-gradient(rgba(250,245,237,0.75), rgba(250,245,237,0.75)), url('assets/images/5283150975331932502.jpg') center/cover no-repeat;
             background-size: cover;
             background-position: center;
             min-height: 100vh;
@@ -570,15 +570,125 @@
         }
 
         /* Адаптивность */
+        /* Планшеты и маленькие ноутбуки */
         @media (max-width: 768px) {
+            section { padding: 60px 16px; }
             .hero h1 { font-size: 2.8rem; }
             .hero .date { font-size: 1.3rem; letter-spacing: 5px; }
             .section-title { font-size: 2rem; }
+            .section-subtitle { font-size: 0.9rem; letter-spacing: 2px; margin-bottom: 30px; }
+
+            /* Оверлей */
+            .overlay-card { padding: 30px 20px 20px; }
+            .overlay-message h2 { font-size: 3rem; }
+            .overlay-message p { font-size: 0.95rem; }
+            .swipe-track { width: min(300px, 90%); height: 54px; }
+            .swipe-handle { width: 46px; height: 46px; }
+
+            /* Герой */
+            .hero { padding: 16px 16px 40px; }
+            .hero-text h1 { font-size: 2.8rem; }
+            .hero-text .hero-date { font-size: 1.4rem; }
+            .hero-image-frame { width: min(600px, 95%); }
+            .hero-image-frame img { border-radius: 16px; }
+
+            /* Календарь */
             .calendar { flex-direction: column; align-items: center; gap: 15px; }
+            .calendar-day { width: 110px; padding: 20px; }
+            .calendar-day .day { font-size: 2.4rem; }
+
+            /* Тайминг */
             .timeline-item { flex-direction: column; }
-            .timeline-time { margin-bottom: 10px; }
-            .countdown-box { width: 90px; padding: 20px; }
-            .countdown-box .number { font-size: 2.8rem; }
+            .timeline-time { margin-bottom: 10px; font-size: 1.6rem; }
+            .timeline { max-width: 100%; }
+
+            /* Обратный отсчёт */
+            .countdown { gap: 12px; }
+            .countdown-box { width: 80px; padding: 18px 10px; }
+            .countdown-box .number { font-size: 2.4rem; }
+            .countdown-box .label { font-size: 0.75rem; }
+
+            /* Дресс-код */
+            .dress-code-frame { padding: 20px 16px; }
+
+            /* Кнопки */
+            .btn { padding: 12px 30px; font-size: 0.85rem; letter-spacing: 1.5px; }
+
+            /* Анкета */
+            form { padding: 24px 16px !important; }
+        }
+
+        /* Телефоны (iPhone SE, маленькие Android) */
+        @media (max-width: 480px) {
+            section { padding: 50px 12px; }
+            .section-title { font-size: 1.7rem; }
+            .section-subtitle { font-size: 0.8rem; margin-bottom: 24px; }
+
+            /* Оверлей */
+            .overlay-card { padding: 24px 16px 16px; border-radius: 16px; }
+            .overlay-message h2 { font-size: 2.4rem; }
+            .overlay-message p { font-size: 0.85rem; letter-spacing: 1px; }
+            .swipe-track { width: min(260px, 85%); height: 50px; }
+            .swipe-label { font-size: 0.8rem; }
+            .swipe-handle { width: 42px; height: 42px; font-size: 1rem; }
+
+            /* Герой */
+            .hero { padding: 12px 12px 30px; }
+            .hero-text { margin-bottom: 16px; gap: 4px; }
+            .hero-text h1 { font-size: 2.2rem; letter-spacing: 1px; }
+            .hero-text .hero-date { font-size: 1.2rem; letter-spacing: 2px; }
+            .hero-image-frame { width: 100%; }
+            .hero-image-frame img { border-radius: 12px; }
+
+            /* Календарь */
+            .calendar-day { width: 90px; padding: 14px; }
+            .calendar-day .month { font-size: 0.8rem; }
+            .calendar-day .day { font-size: 2rem; }
+
+            /* Тайминг */
+            .timeline-time { font-size: 1.4rem; min-width: 80px; }
+            .timeline-text h3 { font-size: 1.1rem; }
+            .timeline-text p { font-size: 0.9rem; }
+
+            /* Обратный отсчёт */
+            .countdown { gap: 8px; }
+            .countdown-box { width: 70px; padding: 14px 6px; border-radius: 8px; }
+            .countdown-box .number { font-size: 2rem; }
+            .countdown-box .label { font-size: 0.7rem; }
+
+            /* Дресс-код */
+            .dress-code-frame { padding: 16px 12px; border-radius: 14px; }
+            .dress-code-frame p { font-size: 0.95rem; }
+
+            /* Кнопки */
+            .btn { padding: 12px 24px; font-size: 0.8rem; letter-spacing: 1px; width: 100%; text-align: center; }
+
+            /* Анкета */
+            form { padding: 20px 12px !important; border-radius: 12px !important; }
+            form label { font-size: 0.95rem !important; }
+            form input[type="text"],
+            form textarea { padding: 12px !important; font-size: 0.9rem !important; }
+
+            /* Контакты */
+            .contacts h3 { font-size: 1.3rem; }
+            .contacts p { font-size: 1rem; }
+
+            /* Подвал */
+            footer { padding: 50px 12px !important; }
+            footer h2 { font-size: 1.8rem !important; }
+            footer p { font-size: 1rem !important; }
+        }
+
+        /* Очень маленькие экраны (iPhone SE 1st gen, 320px) */
+        @media (max-width: 360px) {
+            .section-title { font-size: 1.5rem; }
+            .hero-text h1 { font-size: 1.9rem; }
+            .hero-text .hero-date { font-size: 1rem; }
+            .overlay-message h2 { font-size: 2rem; }
+            .countdown-box { width: 62px; padding: 10px 4px; }
+            .countdown-box .number { font-size: 1.7rem; }
+            .calendar-day { width: 80px; padding: 12px; }
+            .calendar-day .day { font-size: 1.7rem; }
         }
     </style>
 </head>
@@ -594,7 +704,7 @@
                 <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" alt="Photo">
             </div>
             <div class="polaroid polaroid-center">
-                <img src="https://images.unsplash.com/photo-1504198458649-3128b932f49b?auto=format&fit=crop&w=400&q=80" alt="Photo">
+                <img src="https://images.unsplash.com/photo-1504198458649-31c1722653e1?auto=format&fit=crop&w=400&q=80" alt="Photo">
             </div>
             <div class="polaroid polaroid-right">
                 <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" alt="Photo">
@@ -649,18 +759,18 @@
             <div class="calendar">
                 <div class="calendar-day">
                     <div class="month">Четверг</div>
-                    <div class="month">Декабрь</div>
-                    <div class="day">18</div>
+                    <div class="month">Сентябрь</div>
+                    <div class="day">04</div>
                 </div>
                 <div class="calendar-day active">
                     <div class="month">Пятница</div>
-                    <div class="month">Декабрь</div>
-                    <div class="day">19</div>
+                    <div class="month">Сентябрь</div>
+                    <div class="day">05</div>
                 </div>
                 <div class="calendar-day">
                     <div class="month">Суббота</div>
-                    <div class="month">Декабрь</div>
-                    <div class="day">20</div>
+                    <div class="month">Сентябрь</div>
+                    <div class="day">06</div>
                 </div>
             </div>
         </div>
@@ -671,9 +781,9 @@
         <div style="position: relative; z-index: 2;">
         <h2 class="section-title">Место проведения</h2>
         <p class="section-subtitle">Save the place</p>
-        <h3 style="font-size: 2rem; margin-bottom: 10px;">Отель Grand Karat</h3>
-        <p style="font-size: 1.1rem; margin-bottom: 20px;">3 этаж, салон М1-М2</p>
-        <a href="#" class="btn">Как добраться</a>
+        <h3 style="font-size: 2rem; margin-bottom: 10px;">Кафе мечта</h3>
+        <p style="font-size: 1.1rem; margin-bottom: 20px;">1 этаж</p>
+        <a href="https://yandex.ru/maps/org/mechta/1203193149/?ll=39.960241%2C43.419206&mode=search&sll=39.960241%2C43.419206&source=serp_navig&text=кафе%20мечта%20адлер&z=16" target="_blank" class="btn">Как добраться</a>
         </div>
     </section>
 
@@ -757,17 +867,6 @@
             Не ломайте голову над подарками! Ваши конверты помогут осуществить нашу мечту о переезде.<br><br>
             Мы хотим, чтобы этот вечер стал незабываемым в наших и ваших воспоминаниях. Не сдерживайте себя в смехе, танцах и алкоголе. Наслаждайтесь вместе с нами этим прекрасным вечером!
         </p>
-        </div>
-    </section>
-
-    <!-- Контакты -->
-    <section style="background-color: var(--light-bg); max-width: 100%; position: relative;" data-aos="fade-up">
-        <div style="max-width: 800px; margin: 0 auto; position: relative; z-index: 2;">
-            <h2 class="section-title">Контакты</h2>
-            <p style="margin-bottom: 20px;">По всем вопросам, связанным с мероприятием, вы можете обратиться к нашему организатору.</p>
-            <h3 style="font-size: 1.5rem; margin-bottom: 10px;">Екатерина&Никита</h3>
-            <p style="font-size: 1.2rem; margin-bottom: 20px;">+7 (926) 888-77-88</p>
-            <a href="tel:+79268887788" class="btn">Связаться</a>
         </div>
     </section>
 
@@ -862,67 +961,91 @@
         const swipeFill = document.getElementById('swipeFill');
         let overlayOpen = false;
         let dragStart = null;
-        let startOffset = 0;
+        let grabOffset = 0;
 
         function openInvitation() {
             if (overlayOpen) return;
             overlayOpen = true;
             overlay.classList.add('open');
+            // Плавно скрываем оверлей и прокручиваем к блоку 2
             setTimeout(() => {
-                overlay.classList.add('hidden');
-                document.body.classList.remove('overlay-active');
-                const block2 = document.querySelector('.block-2');
-                if (block2) {
-                    block2.scrollIntoView({ behavior: 'smooth' });
-                }
-                // Запускаем анимацию текста после открытия
+                overlay.style.transition = 'opacity 0.6s ease';
+                overlay.style.opacity = '0';
                 setTimeout(() => {
-                    const heroName = document.querySelector('.hero-text h1');
-                    const heroDate = document.querySelector('.hero-text .hero-date');
-                    if (heroName) heroName.classList.add('animated');
-                    if (heroDate) heroDate.classList.add('animated');
-                }, 300);
-            }, 400);
+                    overlay.classList.add('hidden');
+                    overlay.style.opacity = '';
+                    document.body.classList.remove('overlay-active');
+                    // Прокрутка к блоку 2
+                    const block2 = document.querySelector('.block-2');
+                    if (block2) {
+                        block2.scrollIntoView({ behavior: 'smooth' });
+                    }
+                    // Запускаем анимацию текста после прокрутки
+                    setTimeout(() => {
+                        const heroName = document.querySelector('.hero-text h1');
+                        const heroDate = document.querySelector('.hero-text .hero-date');
+                        if (heroName) heroName.classList.add('animated');
+                        if (heroDate) heroDate.classList.add('animated');
+                    }, 600);
+                }, 600);
+            }, 300);
         }
 
         function resetSwipe() {
-            startOffset = 0;
             dragStart = null;
-            swipeHandle.style.transform = 'translateX(0)';
+            grabOffset = 0;
+            swipeHandle.style.left = '10px';
             swipeFill.style.width = '0';
         }
 
         swipeHandle.addEventListener('pointerdown', (event) => {
             dragStart = event.clientX;
+            const handleRect = swipeHandle.getBoundingClientRect();
+            // Запоминаем смещение курсора от левого края ползунка
+            grabOffset = event.clientX - handleRect.left;
             swipeHandle.setPointerCapture(event.pointerId);
+            // Убираем transition на время.dragа для мгновенной реакции
+            swipeHandle.style.transition = 'none';
         });
 
         swipeHandle.addEventListener('pointermove', (event) => {
             if (dragStart === null || overlayOpen) return;
             const trackRect = swipeTrack.getBoundingClientRect();
-            const maxOffset = trackRect.width - swipeHandle.offsetWidth - 20;
-            const delta = event.clientX - dragStart;
-            const offset = Math.min(Math.max(0, startOffset + delta), maxOffset);
-            swipeHandle.style.transform = `translateX(${offset}px)`;
-            swipeFill.style.width = `${offset + swipeHandle.offsetWidth / 2}px`;
-            if (offset >= maxOffset * 0.7) {
+            const handleWidth = swipeHandle.offsetWidth;
+            // Максимальное значение left (от 10px до конца трека)
+            const maxLeft = trackRect.width - handleWidth - 10;
+            // Новая позиция left = позиция мыши в треке минус захват
+            const newLeft = Math.min(Math.max(10, event.clientX - trackRect.left - grabOffset + 10), maxLeft);
+            swipeHandle.style.left = `${newLeft}px`;
+            swipeFill.style.width = `${newLeft - 10 + handleWidth / 2}px`;
+            // Проверка достижения конца (70% от максимального пути)
+            if (newLeft >= maxLeft * 0.7 + 10) {
                 openInvitation();
             }
         });
 
         swipeHandle.addEventListener('pointerup', () => {
-            if (!overlayOpen) resetSwipe();
+            if (!overlayOpen) {
+                swipeHandle.style.transition = 'transform 0.25s ease, left 0.25s ease';
+                resetSwipe();
+            }
         });
-        swipeHandle.addEventListener('pointercancel', resetSwipe);
+        swipeHandle.addEventListener('pointercancel', () => {
+            swipeHandle.style.transition = 'transform 0.25s ease, left 0.25s ease';
+            resetSwipe();
+        });
         swipeHandle.addEventListener('pointerleave', () => {
-            if (!overlayOpen) resetSwipe();
+            if (!overlayOpen) {
+                swipeHandle.style.transition = 'transform 0.25s ease, left 0.25s ease';
+                resetSwipe();
+            }
         });
         swipeTrack.addEventListener('click', () => {
             if (!overlayOpen) openInvitation();
         });
 
         // Обратный отсчет
-        const weddingDate = new Date("Sep 05, 2025 18:00:00").getTime();
+        const weddingDate = new Date("Sep 05, 2026 18:00:00").getTime();
 
         const countdownFunction = setInterval(function() {
             const now = new Date().getTime();
